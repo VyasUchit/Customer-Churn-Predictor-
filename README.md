@@ -19,8 +19,4 @@ This project is a Machine Learning-based web application that predicts whether a
 - Algorithm: Random Forest Classifier
 - Trained on customer behavior dataset
 - Outputs: Churn (Yes/No)
-
-## ▶️ How to Run
-```bash
-pip install -r requirements.txt
-streamlit run app.py
+  
