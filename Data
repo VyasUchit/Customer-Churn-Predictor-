@@ -1,0 +1,14 @@
+| Column                | Meaning                                            
+| --------------------- | --------------------------------------------------
+| **CustomerID**        | Unique ID of customer (remove before training)     
+| **Age**               | Customer's age                                     
+| **Gender**            | Male or Female                                     
+| **Tenure**            | How many months/customer has been with the company 
+| **Usage Frequency**   | How frequently customer uses the service           
+| **Support Calls**     | Number of customer support calls made              
+| **Payment Delay**     | Number of days payment was delayed                 
+| **Subscription Type** | Type of plan (Basic, Standard, Premium, etc.)     
+| **Contract Length**   | Contract duration (Monthly, Quarterly, Annual)     
+| **Total Spend**       | Total amount spent by customer                     
+| **Last Interaction**  | Days since last interaction with company           
+| **Churn**             | Target column (0 = Stay, 1 = Leave)                
