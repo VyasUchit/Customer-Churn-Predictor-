@@ -109,7 +109,7 @@ if st.session_state.page == "Dashboard":
 # Page 3 --> Prediction
 
 if st.session_state.page == "Predict":
-    st.title("🎯 Customer Prediction Tool")
+    st.title("🎯 Customer Churn Prediction System")
 
 
     st.write("Enter customer details below and predict whether the customer will churn or not.")
