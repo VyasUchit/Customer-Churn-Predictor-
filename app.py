@@ -94,9 +94,6 @@ if st.session_state.page == "Dashboard":
     ax.set_title("Churn vs no Churn Distribution")
     st.pyplot(fig)
 
-    st.subheader("Model Insights")
-    st.write("Here you can add more graphs like Subscription vs churn etx...")
-
 
 # Page 3 --> Prediction
 
