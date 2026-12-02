@@ -10,74 +10,65 @@ if "page" not in st.session_state:
 
 # Sidebar Navigation
 
-st.sidebar.title("📌 Navigation")
+st.sidebar.title("Navigation")
 
-if st.sidebar.button("🏠 Home"):
+if st.sidebar.button("Home"):
     st.session_state.page = "Home"
 
-if st.sidebar.button("📊 Dashboard"):
+if st.sidebar.button("Dashboard"):
     st.session_state.page = "Dashboard"
 
-if st.sidebar.button("🎯 Predict"):
+if st.sidebar.button("Predict"):
     st.session_state.page = "Predict"
 
 
 # Page 1 --> Home Page
 
 if st.session_state.page == "Home":
-    st.title("📉 Customer Churn Prediction System")
-    st.markdown("### 🚀 Predict. Understand. Retain Customers.")
+    st.title("Customer Churn Prediction System")
+    st.markdown("Predict. Understand. Retain Customers.")
 
     # small animation effect
     with st.spinner("Loading system..."):
         st.progress(100)
 
-    st.success("System Ready ✅")
+    st.success("System Ready ")
 
     st.divider()
 
-    # 🔥 Feature Cards (UI Style)
     col1, col2, col3 = st.columns(3)
 
     with col1:
-        st.markdown("## 📊")
         st.markdown("### Real-time Prediction")
         st.write("Instantly predict customer churn using ML model.")
 
     with col2:
-        st.markdown("## 🧠")
         st.markdown("### Smart Insights")
         st.write("Understand customer behavior patterns.")
 
     with col3:
-        st.markdown("## ⚡")
         st.markdown("### Fast & Simple UI")
         st.write("Clean and interactive Streamlit interface.")
 
     st.divider()
 
-    # 🎯 Goal Section (animated feel)
-    st.markdown("## 🎯 Goal")
+    st.markdown(" Goal")
     st.info("Help businesses reduce customer loss using data-driven insights.")
 
     st.divider()
 
-    # 👨‍💻 Developer Section
-    st.markdown("## 👨‍💻 Developer")
+    st.markdown("Developer")
     st.success("Uchit Vyas")
 
-    # small UI feedback animation
-    st.toast("Welcome to Churn Prediction System 🚀")
+    st.toast("Welcome to Churn Prediction System ")
 
 # Page 2 --> Dashboard
 
 if st.session_state.page == "Dashboard":
-    st.title("📊 Analytics Dashboard")
+    st.title("Analytics Dashboard")
 
     st.subheader("Feature Importance")
     
-    import matplotlib.pyplot as plt
-
     importances = model.feature_importances_
     features = model.feature_names_in_
 
@@ -109,7 +100,7 @@ if st.session_state.page == "Dashboard":
 # Page 3 --> Prediction
 
 if st.session_state.page == "Predict":
-    st.title("🎯 Customer Churn Prediction System")
+    st.title("Customer Churn Prediction System")
 
 
     st.write("Enter customer details below and predict whether the customer will churn or not.")
@@ -198,7 +189,7 @@ if st.session_state.page == "Predict":
     # Prediction 
 
     
-    if st.button("🔍 Predict Churn"):
+    if st.button("Predict Churn"):
 
         feature_names = [
             "Age",
@@ -239,9 +230,9 @@ if st.session_state.page == "Predict":
         proba = model.predict_proba(input_data)[0][1]
         
         if prediction[0] == 1:
-            st.error(f"⚠️ Customer is likely to CHURN ({proba:.2%})")
+            st.error(f"Customer is likely to CHURN ({proba:.2%})")
         else:
-            st.success(f"✅ Customer will STAY ({(1-proba):.2%} confidence)")
+            st.success(f"Customer will STAY ({(1-proba):.2%} confidence)")
         st.divider()
 
         st.subheader("Customer Details Entered")
